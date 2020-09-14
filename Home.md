@@ -11,6 +11,8 @@ Welcome to the ZooDB wiki!
 
 * ZooDB
 * * Benutzerseite/Index
+* * Login
+* * Registrieren
 * Fundplatz
 * * Fundplatz erfassen
 * * Fundplatz ändern
