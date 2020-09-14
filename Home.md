@@ -6,16 +6,34 @@ Welcome to the ZooDB wiki!
 4. Wie erhalte ich einen Zugang zu ZoodB?
 
 ## 1. Was ist ZooDB?
-lore ipsume
-##2. Wofür ist ZooDB gedacht?
-lore ipsume
-##3. An wen richtet sich ZooDB?
-lore ipsume
-##4. Wie erhalte ich einen Zugang zu ZoodB?
-lore ipsume
+
+lore ipsum
+
+## 2. Wofür ist ZooDB gedacht?
+
+lore ipsum
+
+## 3. An wen richtet sich ZooDB?
+
+lore ipsum
+
+## 4. Wie erhalte ich einen Zugang zu ZoodB?
+
+lore ipsum
 
 
-[Knochen erfassen](sdf)
+### Hilfeseiten:
+
+* ZooDB
+* * Benutzerseite/Index
+* Fundplatz
+* Befund
+* Knochen
+* * [Knochen erfassen](knochen_erfassen)
+* Literatur
+* Abfragen
+* Gruppieren
+* Verwaltung
 
 
 
