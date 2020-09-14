@@ -29,7 +29,7 @@ lore ipsum
 * Fundplatz
 * Befund
 * Knochen
-* * [Knochen erfassen](knochen_erfassen)
+* * [Knochen erfassen](Knochen-erfassen)
 * Literatur
 * Abfragen
 * Gruppieren
