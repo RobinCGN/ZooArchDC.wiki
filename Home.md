@@ -1,3 +1,6 @@
+![Bones on a shelf](https://archaeozoologie.phil-fak.uni-koeln.de/sites/archaeozoologie/_processed_/3/3/csm_background_4_27487a21f6.jpg)
+
+
 Welcome to the ZooDB wiki!
 
 1. Was ist ZooDB?
