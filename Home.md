@@ -30,7 +30,7 @@ Welcome to the ZooDB wiki!
 * Abfragen
 * Gruppieren
 * Verwaltung
-* * CSV-Import
+* * [CSV-Import](CSV-import)
 
 
 ## 1. Was ist ZooDB?
