@@ -5,21 +5,6 @@ Welcome to the ZooDB wiki!
 3. An wen richtet sich ZooDB?
 4. Wie erhalte ich einen Zugang zu ZoodB?
 
-## 1. Was ist ZooDB?
-
-lore ipsum
-
-## 2. Wofür ist ZooDB gedacht?
-
-lore ipsum
-
-## 3. An wen richtet sich ZooDB?
-
-lore ipsum
-
-## 4. Wie erhalte ich einen Zugang zu ZoodB?
-
-lore ipsum
 
 
 ### Hilfeseiten:
@@ -46,6 +31,24 @@ lore ipsum
 * Gruppieren
 * Verwaltung
 * * CSV-Import
+
+
+## 1. Was ist ZooDB?
+
+lore ipsum
+
+## 2. Wofür ist ZooDB gedacht?
+
+lore ipsum
+
+## 3. An wen richtet sich ZooDB?
+
+lore ipsum
+
+## 4. Wie erhalte ich einen Zugang zu ZoodB?
+
+lore ipsum
+
 
 
 
