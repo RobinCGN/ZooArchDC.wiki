@@ -27,13 +27,25 @@ lore ipsum
 * ZooDB
 * * Benutzerseite/Index
 * Fundplatz
+* * Fundplatz erfassen
+* * Fundplatz ändern
+* * Fundplatz löschen
 * Befund
+* * [Befund erfassen](Befund-erfassen)
+* * Befund ändern
+* * Befund löschen
 * Knochen
 * * [Knochen erfassen](Knochen-erfassen)
+* * [Knochen erfassen](Knochen-erfassen)
+* * Knochen löschen
 * Literatur
+* * Literatur erfassen
+* * Literatur ändern
+* * Literatur löschen
 * Abfragen
 * Gruppieren
 * Verwaltung
+* * CSV-Import
 
 
 
