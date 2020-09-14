@@ -1,5 +1,3 @@
-# CSV-Import
-
 
 1. Alte Fundplatz- und Befund-, Literaturspalten (z.B. 'Lfd. Nr.', 'Land', 'Fundort', 'Bundesland', 'Datierung allgemein', 'Datierung relativ', 'Datierung absolut', 'Befundart' 'Literatur') löschen!
 2. Spalte 'fundplatz_id', 'befund_id' hinzufügen, nachschauen, welche ID der jeweilige Fundplatz hat und als Ganzzahl eintragen
