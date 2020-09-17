@@ -1,17 +1,17 @@
-# ZooDB Wiki / Hilfeseiten
+# ZooArchDC Wiki / Hilfeseiten
 
-Welcome to the ZooDB wiki!
+Welcome to the ZooArchDC wiki!
 
-1. [Was ist ZooDB?](#1-was-ist-zoodb)
-2. Wofür ist ZooDB gedacht?
-3. An wen richtet sich ZooDB?
-4. Wie erhalte ich einen Zugang zu ZoodB?
+1. [Was ist ZooArchDC?](#1-was-ist-ZooArchDC)
+2. Wofür ist ZooArchDC gedacht?
+3. An wen richtet sich ZooArchDC?
+4. Wie erhalte ich einen Zugang zu ZooArchDC?
 
 
 
 ### Hilfeseiten:
 
-* ZooDB
+* ZooArchDC
 * * Benutzerseite/Index
 * * Login
 * * Registrieren
@@ -37,19 +37,19 @@ Welcome to the ZooDB wiki!
 * * [CSV-Import](CSV-import)
 
 
-## 1. Was ist ZooDB?
+## 1. Was ist ZooArchDC?
 
 lore ipsum
 
-## 2. Wofür ist ZooDB gedacht?
+## 2. Wofür ist ZooArchDC gedacht?
 
 lore ipsum
 
-## 3. An wen richtet sich ZooDB?
+## 3. An wen richtet sich ZooArchDC?
 
 lore ipsum
 
-## 4. Wie erhalte ich einen Zugang zu ZoodB?
+## 4. Wie erhalte ich einen Zugang zu ZooArchDC?
 
 lore ipsum
 
